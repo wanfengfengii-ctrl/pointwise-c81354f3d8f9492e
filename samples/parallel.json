@@ -1,0 +1,22 @@
+{
+  "courtyard": {
+    "release_id": "courtyard-parallel",
+    "initial": {"left": {"frame_id": "L0", "level": 5}, "right": {"frame_id": "R0", "level": 5}},
+    "bounds": [9, 11],
+    "steps": {
+      "left": [{"step_id": "l-up", "frame_id": "L6", "level": 6}, {"step_id": "l-rest", "frame_id": "L0", "level": 5}, {"step_id": "l-finale", "frame_id": "LF", "level": 5}],
+      "right": [{"step_id": "r-up", "frame_id": "R6", "level": 6}, {"step_id": "r-rest", "frame_id": "R0", "level": 5}, {"step_id": "r-finale", "frame_id": "RF", "level": 5}]
+    },
+    "required_pairs": [["l-finale", "r-finale"]]
+  },
+  "overlap": {
+    "release_id": "overlap-parallel",
+    "initial": {"left": {"frame_id": "OL0", "level": 5}, "right": {"frame_id": "OR0", "level": 5}},
+    "bounds": [9, 11],
+    "steps": {
+      "left": [{"step_id": "l-one", "frame_id": "OL1", "level": 5}, {"step_id": "l-two", "frame_id": "OL2", "level": 7}],
+      "right": [{"step_id": "r-one", "frame_id": "OR1", "level": 4}, {"step_id": "r-two", "frame_id": "OR2", "level": 4}]
+    },
+    "required_pairs": [["l-one", "r-one"], ["l-one", "r-two"], ["l-two", "r-two"]]
+  }
+}
